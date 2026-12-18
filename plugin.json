@@ -1,0 +1,17 @@
+{
+  "name": "sql-relational-schema-normalization",
+  "displayName": "Relational Data Modeling, Normalization, and Foreign Key Integrity (Mô hình hóa Dữ liệu Quan hệ, Chuẩn hóa và Toàn vẹn Khóa ngoại)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-relational-schema-normalization",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Relational Data Modeling, Normalization, and Foreign Key Integrity | Mô hình hóa Dữ liệu Quan hệ, Chuẩn hóa và Toàn vẹn Khóa ngoại - Thiết kế schema quan hệ chuẩn hóa tới BCNF với khóa",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-relational-schema-normalization (Mô hình hóa Dữ liệu Quan hệ, Chuẩn hóa và Toàn vẹn Khóa ngoại) to my current task",
+    "Validate inputs and checklist for sql-relational-schema-normalization"
+  ]
+}
